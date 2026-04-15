@@ -5,36 +5,76 @@
     <title>Real Madrid Fan Page</title>
     <style>
         body {
-            font-family: Arial;
+            font-family: 'Segoe UI', Arial;
             margin: 0;
-            background: #f5f5f5;
+            background: #eef1f5;
         }
+
         header {
-            background: white;
-            color: black;
             text-align: center;
-            padding: 20px;
-            border-bottom: 3px solid gold;
+            padding: 30px;
+            background: white;
+            border-bottom: 4px solid gold;
         }
+
         nav {
             background: #111;
-            padding: 10px;
+            padding: 15px;
             text-align: center;
         }
+
         nav a {
             color: white;
-            margin: 15px;
+            margin: 0 15px;
             text-decoration: none;
+            font-weight: bold;
         }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
         section {
-            padding: 20px;
             background: white;
             margin: 20px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .stadium img {
+            width: 100%;
             border-radius: 10px;
         }
+
+        .players {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .player-card {
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            width: 30%;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .player-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
         footer {
             text-align: center;
-            padding: 10px;
+            padding: 15px;
             background: #111;
             color: white;
         }
@@ -53,24 +93,40 @@
     <a href="#">Cầu thủ</a>
 </nav>
 
-<section>
-    <h2>🏆 Giới thiệu</h2>
-    <p>Real Madrid là câu lạc bộ bóng đá nổi tiếng nhất thế giới với lịch sử giàu thành tích.</p>
-</section>
+<div class="container">
 
 <section>
     <h2>🏟️ Sân vận động</h2>
-    <p>Santiago Bernabéu là sân nhà của Real Madrid.</p>
+    <div class="stadium">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Santiago_Bernabeu_Stadium.jpg">
+        <p><strong>Santiago Bernabéu</strong></p>
+        <p>📍 Địa chỉ: Av. de Concha Espina, 1, 28036 Madrid, Tây Ban Nha</p>
+    </div>
 </section>
 
 <section>
     <h2>⭐ Cầu thủ nổi bật</h2>
-    <ul>
-        <li>Vinícius Jr</li>
-        <li>Jude Bellingham</li>
-        <li>Luka Modrić</li>
-    </ul>
+    <div class="players">
+
+        <div class="player-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Vinicius_Jr_2023.jpg">
+            <p><strong>Vinícius Jr</strong></p>
+        </div>
+
+        <div class="player-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Jude_Bellingham_2023.jpg">
+            <p><strong>Jude Bellingham</strong></p>
+        </div>
+
+        <div class="player-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Luka_Modric_2021.jpg">
+            <p><strong>Luka Modrić</strong></p>
+        </div>
+
+    </div>
 </section>
+
+</div>
 
 <footer>
     <p>© 2026 Real Madrid Fan Website</p>
